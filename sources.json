@@ -1,6 +1,6 @@
 {
   "categories": [
-    { "name": "Noka Lites",   "desc": "lite builds",        "url": "https://gofile.io/d/Wj2PKr", "hidden": ["tools"] },
+    { "name": "Noka Lites",   "desc": "lite builds",        "url": "https://gofile.io/d/Wj2PKr", "hidden": ["tools"], "order": ["Delta"] },
     { "name": "Noka Regular", "desc": "regular builds",     "url": "https://gofile.io/d/OBtbWB" },
     { "name": "Tools",        "desc": "utilities & extras", "url": "https://gofile.io/d/htTJsv" }
   ]
